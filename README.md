@@ -41,6 +41,10 @@ As principais tecnologias e pacotes utilizados incluem:
 * **Pagamentos:** Integração de fluxo financeiro gerenciada através do pacote `pay`.
 * **Variáveis de Ambiente:** Gerenciamento seguro de credenciais e chaves de API utilizando o pacote `flutter_dotenv`.
 
+## Baixe o app pela release
+[Release](https://github.com/NhacDelivery/Nhac/releases)
+
+
 ## Como Executar o Projeto
 
 Siga os passos abaixo para testar o aplicativo em seu ambiente de desenvolvimento local. É necessário ter o ambiente Flutter configurado na sua máquina.
